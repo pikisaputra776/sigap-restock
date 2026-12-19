@@ -21,7 +21,7 @@ class ProductSeeder extends Seeder
         foreach ($titles as $title) {
             foreach ($sizes as $size) {
                 foreach ($colors as $color => $colorCode) {
-                    $code = $title['prefix'] . '-' . $size . '-' . $colorCode;
+                    $code = $title['prefix'].'-'.$size.'-'.$colorCode;
                     $product = Product::firstOrNew(['code' => $code]);
                     $product->fill([
                         'name' => $title['name'],
