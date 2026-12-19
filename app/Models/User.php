@@ -29,7 +29,7 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
  * @property Carbon|null $updated_at
  */
 #[Fillable(['name', 'email',
-        'role', 'password'])]
+    'role', 'password'])]
 #[Hidden(['password', 'two_factor_secret', 'two_factor_recovery_codes', 'remember_token'])]
 class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
 {
@@ -81,5 +81,3 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
         return $this->hasRole('petugas_gudang');
     }
 }
-
-
